@@ -1,3 +1,3 @@
-# devHub - Meetups and lectures
+# devHub - meetups and lectures
 
-Implemented adding meetups and lectures. 
+Implemented adding meetups and lectures.
